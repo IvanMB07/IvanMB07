@@ -30,6 +30,6 @@ Estudiante de Ingeniería Informática en la Universidad de Castilla-La Mancha. 
 
 ## Cómo trabajo
 
-- Primero el problema, después la herramienta: si algo se puede hacer con 13 MB de RAM, no necesita 150.
-- Local y privado por defecto; la nube, cuando aporta algo de verdad.
-- Automatizar lo repetitivo y dejar el criterio para las personas.
+Soy de los que se quedan dándole vueltas a las cosas hasta que encajan. Me gusta entender bien un problema antes de ponerme a programar, y prefiero las soluciones sencillas que se pueden mantener sin pelearse con ellas cada semana.
+
+Aprendo construyendo: casi todo lo que sé de verdad ha salido de proyectos propios que uso a diario. Y si una tarea se repite, probablemente acabe automatizándola.
